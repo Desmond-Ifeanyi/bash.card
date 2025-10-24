@@ -3,6 +3,19 @@
     padding: 0;
 }
 
+figcaption{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+
+
+
+.container:nth-child(2){
+background-color: brown;
+color: white;
+}
 body{
 
     background-color: blanchedalmond;
@@ -15,7 +28,11 @@ body{
     margin-top: 4rem;
     border: 2px solid rgb(250, 212, 155);
     border-radius: 5px;
-}
+    box-shadow:  10px  10px  10px rgba(0, 0, 0, 0.15);
+
+    
+    }
+
 
 .container img{
 border-radius: 50%;
@@ -37,6 +54,7 @@ border: 1px solid black;
     margin-left: 1rem;
     margin-right: 2rem;
     margin-top: 1.5rem;
+     border-bottom:1px solid black;
 }
 .loga{
   display: flex;
@@ -47,8 +65,9 @@ border: 1px solid black;
     /* background-color: blue; */
     padding: 1rem;
     /* width: 17rem; */
-   border-top:1px solid black;
-       border-bottom:1px solid black;
+    border-top:1px solid black;
+    border-bottom:1px solid black;
+    text-transform: capitalize;
 }
 
 .loga p{
@@ -64,10 +83,7 @@ border: 1px solid black;
     margin-bottom: 1rem;
     /* background-color: blue; */
 }
-.logo{
-       border-bottom:1px solid black;
-       /* padding: 1rem; */
-}
+
 .ten{
     text-align: center;
     background-color: red;
