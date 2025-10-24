@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+
+    background-color: blanchedalmond;
+}
+.container{
+    background-color: white;
+    justify-self: center;
+    width: 19rem;
+    height: 32rem;
+    margin-top: 4rem;
+    border: 2px solid rgb(250, 212, 155);
+    border-radius: 5px;
+}
+
+.container img{
+border-radius: 50%;
+position: relative;
+top: 2rem;
+left: 4rem;
+padding: 1rem;
+border: 1px solid black;
+}
+
+.bill{
+    margin-left: 5rem;
+    margin-top: 3rem;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 1rem;
+    margin-right: 2rem;
+    margin-top: 1.5rem;
+}
+.loga{
+  display: flex;
+    justify-content: space-between;
+    margin-left: 1rem;
+    margin-right: 2rem;
+    margin-top: 1.5rem;
+    /* background-color: blue; */
+    padding: 1rem;
+    /* width: 17rem; */
+   border-top:1px solid black;
+       border-bottom:1px solid black;
+}
+
+.loga p{
+
+    margin-right: 9rem;
+}
+.fa-clock{
+    position: relative;
+    right: 1rem;
+}
+.logo p{
+    margin-right: 9rem;
+    margin-bottom: 1rem;
+    /* background-color: blue; */
+}
+.logo{
+       border-bottom:1px solid black;
+       /* padding: 1rem; */
+}
+.ten{
+    text-align: center;
+    background-color: red;
+    font-weight: 900;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+.five{
+    width: 1rem;
+     padding: 5px;
+     border-radius: 5px;
+    text-align: center;
+    color: white;
+    margin-bottom: 1rem;
+    background-color: aqua;
+}
+.logos{
+    display: flex;
+    margin-left: 1rem;
+    margin-top: 1.5rem;
+ 
+      
+}
+.logos p{
+    margin-left: 1rem;
+}
